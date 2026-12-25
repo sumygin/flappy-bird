@@ -69,7 +69,7 @@ class Agent:
 
             if obst_top.x + obst_top.w < player.x and len(obstacles) > 2: #if we have passed the first obstacle in list
                 obst_top = obstacles[2]
-                obst_bt = obstacles[3]       
+                obst_bt = obstacles[3]
 
                 if len(obstacles) > 4:
                     next_obst_top = obstacles[4]

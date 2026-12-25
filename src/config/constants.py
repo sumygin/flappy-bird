@@ -8,13 +8,13 @@ SCROLL_SPEED = 15
 #game
 FPS = 60
 
-MODE = "watch" #train, watch, play
+MODE = "train" #train, watch, play
 
 AGENT = MODE in ("train", "watch")
 TRAINING = MODE == "train"
 
 #obstacles
-OBSTACLE_FREQ = 30 #default 30 
+OBSTACLE_FREQ = 35 #default 30. 35 = every pipe passable up to 1077px window height
 
 OBSTACLE_MIN_GAP_HEIGHT = 300
 OBSTACLE_MAX_GAP_HEIGHT = 300
@@ -42,15 +42,15 @@ OBST_COL = WHITE
 BIRD_COL = RED
 
 #agent
-LR = 0.1
-dx_BINSIZE = 30
-dy_BINSIZE = 50
-vy_BINSIZE = 3
+LR = 0.4
+dx_BINSIZE = 75
+dy_BINSIZE = 65
+vy_BINSIZE = 10
 next_dx_BINSIZE = 100
-next_dy_BINSIZE = 100
+next_dy_BINSIZE = 200
 
-EPSILON = 0 if MODE == "watch" else 0
-EPSILON_MIN = 0.01
+EPSILON = 0 if MODE == "watch" else 0.1
+EPSILON_MIN = 0.001
 EPSILON_DECAY = 0.999
 
 GAMMA = 0.975

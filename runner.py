@@ -51,8 +51,6 @@ def main():
         screenManager = Screen(width=WIDTH, height=HEIGHT)
         bird = Bird(x=BIRD_X, y=HEIGHT*0.5, r=BIRD_RAD, height=HEIGHT)
 
-        
-
         while running:
             if not TRAINING: clock.tick(FPS)   
 
